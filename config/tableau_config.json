@@ -1,0 +1,13 @@
+{
+  "data_sources": {
+    "pipeline_summary": "data/tableau_export/pipeline_summary.csv",
+    "model_metrics": "data/results/model_metrics_summary.csv",
+    "scalability_summary": "data/tableau_export/scalability_summary.csv"
+  },
+  "dashboards": [
+    "Data quality and pipeline monitoring",
+    "Model performance and feature importance",
+    "Business insights and recommendations",
+    "Scalability and cost analysis"
+  ]
+}

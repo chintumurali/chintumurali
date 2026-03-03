@@ -1,0 +1,14 @@
+Stage,Count,Note
+Raw Train Fold1,723412,Rows
+Raw Test Fold1,241521,Rows
+Raw Train Fold2,716683,Rows
+Raw Test Fold2,241988,Rows
+Raw Train Fold3,719111,Rows
+Raw Test Fold3,239093,Rows
+Raw Train Fold4,718768,Rows
+Raw Test Fold4,242331,Rows
+Raw Train Fold5,722602,Rows
+Raw Test Fold5,235259,Rows
+Processed Parquet,5,Folds written
+Scaled Features,5,Folds
+Models Trained,20,5 folds x 4 models (LR RF GBT DT)

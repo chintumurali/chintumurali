@@ -1,0 +1,8 @@
+Metric,Value,Note
+Total train rows (all folds approx),3600576,Sum across 5 folds
+Total test rows (all folds approx),1198192,Sum across 5 folds
+Folds,5,Cross-validation
+Models trained,20,5 folds x 4 models (LR RF GBT DT)
+Storage format,Parquet,Columnar compressed
+Processing mode,Local Spark,Single node
+Features,136,LibSVM-derived

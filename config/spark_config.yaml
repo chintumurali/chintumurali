@@ -1,0 +1,10 @@
+# Spark configuration for ML Big Data project (7006SCN)
+# Used as reference; notebooks may set config directly in SparkSession.builder
+
+appName: "ML Project"
+master: "local[*]"
+driverMemory: "8g"
+sqlShufflePartitions: 10
+
+# Optional: uncomment to pass to driver JVM (e.g. Java 18+ security manager)
+# driverExtraJavaOptions: "-Djava.security.manager=allow"

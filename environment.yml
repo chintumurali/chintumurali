@@ -1,0 +1,14 @@
+# Conda environment for ML Big Data project (7006SCN)
+# Create: conda env create -f environment.yml
+# Activate: conda activate mlproject
+# Update: conda env update -f environment.yml --prune
+
+name: mlproject
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.11,<3.13
+  - pip
+  - pip:
+    - -r requirements.txt
